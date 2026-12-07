@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "com.chromatext.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinFontRenderer",
+    "MixinGuiEditSign",
+    "MixinGuiTextField",
+    "MixinGuiScreenBook"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "mixins.chromatext.refmap.json"
+}

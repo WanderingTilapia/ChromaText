@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# 本地开发环境
+run/
+local/
+
+# 日志与崩溃转储
+*.log
+hs_err_pid*
+replay_pid*
+
+# 第三方依赖：仓库里不包含，自行从 CurseForge 下载放进 libs/
+libs/*.jar

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "com.chromatext.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "com.chromatext.ChromaTextMixinPlugin",
+  "client": [
+    "MixinTextComponent"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "mixins.chromatext.refmap.json"
+}
